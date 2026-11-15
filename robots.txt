@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /wp-admin/
 Allow: /wp-admin/admin-ajax.php
 
-Sitemap: https://carstauto-ship-it.github.io/dumi-wp-preview/sitemap.xml
+Sitemap: https://dumi-sheepskin.com/sitemap.xml
